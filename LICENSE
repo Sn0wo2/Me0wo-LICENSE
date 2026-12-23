@@ -1,27 +1,51 @@
-SPDX-License-Identifier: LicenseRef-Me0wo-1.3
-
 Me0wo Public License
-Version 1.3, July 2026
+Version 2.0, December 2026
 
-TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+0. Selection and scope.
+
+   The Licensor may specify the following settings in a Selection
+   notice. The notice must be a text file named SELECTION distributed
+   with the Work. Its first line must read "Me0wo Public License 2.0
+   Selection". It may include "Work:" and "Copyright:" lines. Keys and
+   values are case-sensitive and must use the spellings below. Settings
+   may appear in any order. Blank lines are ignored.
+
+   Source: Required (default) or Relaxed
+   Commercial: Allowed (default) or NC
+   AI: Unrestricted (default), Named or ALL
+   Vendor: one identified legal person per line, repeated as needed
+           (at least one for Named, prohibited for other modes)
+
+   Each key except Vendor may appear only once.
+   Omitted settings take their defaults. NC incorporates Me0wo
+   Non-Commercial Terms 2.0 (LICENSE-NC). Named and ALL incorporate
+   Me0wo AI Vendor Exclusion 2.0 (LICENSE-AI). The selected terms,
+   notice and this document form one License. All conditions apply
+   together. Each restriction limits every grant, including Sections
+   2, 3 and 5. Permission under one provision never overrides another
+   restriction. Unselected files have no effect.
+
+   Only the Licensor acting with sufficient rights may make a selection
+   for a release. It travels unchanged with that release. No later edit
+   to a list or website changes it. Missing incorporated texts, invalid
+   or conflicting settings or an empty Named list confer no permission
+   pending clarification from the Licensor. Removing a notice or file
+   does not activate defaults or expand rights.
 
 1. Definitions.
 
-   "License" shall mean the terms and conditions for use, reproduction,
-   modification, public performance, public display, making available,
-   sublicensing, distribution, and network use as defined by this
-   document.
+   "License" means the complete terms determined under Section 0.
 
-   "Licensor" shall mean Me0wo, the copyright owner, or any entity
-   authorized by Me0wo or the copyright owner to grant this License.
+   "Licensor" means the rights holder or authorized representative
+   offering the Work under this License, within its authority.
 
    "Legal Entity" shall mean the union of the acting entity and all
    other entities that control, are controlled by, or are under common
    control with that entity. For the purposes of this definition,
    "control" means (i) the power, direct or indirect, to cause the
    direction or management of such entity, whether by contract or
-   otherwise, or (ii) ownership of fifty percent (50%) or more of the
-   outstanding shares, or (iii) beneficial ownership of such entity.
+   otherwise, or (ii) direct or indirect ownership of more than
+   half the voting rights of such entity.
 
    "You" (or "Your") shall mean an individual or Legal Entity exercising
    permissions granted by this License.
@@ -39,8 +63,10 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    and conversions to other media types.
 
    "Work" shall mean the work of authorship, whether in Source or
-   Object form, made available under this License, as indicated by a
-   copyright notice that is included in or attached to the work.
+   Object form, made available under this License, including source code,
+   documentation, datasets, prompts, weights and other materials
+   identified in the release. Separately licensed third-party material
+   remains subject to its own terms.
 
    "Derivative Work" shall mean any work, whether in Source or Object
    form, that is based on, derived from, adapted from, translated from,
@@ -114,7 +140,14 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    comply with all of the following conditions:
 
    (a) License Copy. You must give any recipients of the Work or
-       Derivative Works a copy of this License.
+       Derivative Works the complete, unchanged License, including
+       the Selection notice if any and all incorporated attachments.
+       Give network users prominent access to the same materials.
+       Every sublicense and onward transfer must preserve these terms
+       for the Work, all portions of it and all Derivative Works in any
+       form. You may
+       not grant broader rights than You received or bypass conditions
+       through agents or separate agreements.
 
    (b) Modified Files. You must cause any modified files to carry
        prominent notices stating that You changed the files.
@@ -125,7 +158,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
        distribute or make available, excluding notices that do not
        pertain to any part of the Derivative Work.
 
-   (d) Attribution. You must include a prominent attribution to Me0wo
+   (d) Attribution. You must include a prominent attribution to the Licensor
        and any other designated Contributors in any public use, Network
        Use, making available, or distribution of the Work or Derivative
        Works, in a manner reasonably designed to inform recipients or
@@ -164,14 +197,18 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    Work shall be submitted under the terms and conditions of this
    License, without any additional terms or conditions.
 
-   In addition, by submitting a Contribution, You grant the Licensor a
-   perpetual, worldwide, non-exclusive, no-charge, royalty-free,
-   irrevocable, sublicensable license to use, reproduce, modify, prepare
-   Derivative Works of, publicly display, publicly perform, make
-   available, distribute, sublicense, commercialize, and relicense Your
-   Contribution, including under commercial, proprietary, or otherwise
-   different license terms. You represent that You have the right to
-   grant this license for Your Contribution.
+   Unless You explicitly opt out in writing at submission, You also
+   grant the Licensor a perpetual, worldwide, non-exclusive, no-charge,
+   royalty-free, irrevocable copyright license to reproduce, modify,
+   distribute, publicly display, perform, sublicense and relicense Your
+   Contribution separately, including under proprietary terms. This
+   separate grant does not change the terms for the existing release.
+   This separate grant is subject to any selected NC and AI
+   restrictions. Releasing the Contribution under broader terms,
+   including commercial terms under NC or without an AI exclusion,
+   requires separate written permission from the Contributor or other
+   relevant rights holder. You represent that You have authority to
+   make this grant.
 
    Notwithstanding the above, nothing herein shall supersede or modify
    the terms of any separate written license agreement You may have
@@ -266,14 +303,25 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
     The following definitions and conditions apply in addition to
     Section 4 and qualify the scope of the licenses granted above.
 
-    "Corresponding Source" for a work in Object form means all Source
+    If Source is Relaxed, the rest of Section 11 does not apply.
+    You need not disclose Source and may license Your own additions
+    separately, including on proprietary terms, subject to Sections
+    0 through 10 and all incorporated attachments.
+
+    "Corresponding Source" for any distributed or hosted version
+    means the preferred Source for modifying that version and all Source
     form needed to generate, reproduce, build, install, run, operate,
-    debug, and modify the Object form, including scripts, build files,
+    debug, and modify that version, including scripts, build files,
     interface files, configuration files, dependency manifests, and other
     materials used to control those activities. However, it does not
     include System Libraries or general-purpose tools that are generally
     available to the public, used unmodified in performing those
     activities, and not part of the Work or Derivative Work.
+
+    Replace private keys, credentials, personal data and confidential
+    customer values with safe examples and instructions sufficient to
+    build and run an equivalent instance with the user's own values.
+    This exception does not permit withholding code or build logic.
 
     "System Libraries" means components that are normally distributed
     with or as part of a major component of the operating system,
@@ -285,16 +333,22 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
         available the Work or any Derivative Work in Object form, You
         must provide the complete Corresponding Source for that Object
         form under the terms of this License. The Corresponding Source
-        must be provided either together with the Object form, or through
-        a clear and durable written offer or network location that
-        remains valid for at least five (5) years after Your last
-        distribution of that Object form.
+        must be provided in one of these ways: together with the Object
+        form; through a prominently disclosed download available to
+        recipients at no additional charge and kept working for at least
+        five (5) years after Your last distribution of that Object form;
+        or through a prominently disclosed written offer, valid for the
+        same period, to provide the Corresponding Source at no additional
+        charge.
 
     (b) Network Source Requirement. If You make the functionality of the
         Work or a Derivative Work available through Network Use, You must
         prominently offer all users of that Network Use a copy of this
         License and the complete Corresponding Source of the Work or
-        Derivative Work under the terms of this License.
+        Derivative Work under the terms of this License. Provide
+        a working download at no additional charge throughout use
+        for the exact version served, including modifications, even
+        when access is through a proxy, wrapper or third-party host.
 
     (c) Same License for Derivative Works. Any Derivative Work that You
         distribute, make available, or use through Network Use must be
@@ -304,8 +358,8 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
         You may add Your own copyright statements to Your modifications.
         You may also license Your own modifications separately under
-        different terms, including commercial or proprietary terms,
-        provided that the complete Derivative Work remains available to
+        different terms, including proprietary terms, provided that the
+        complete Derivative Work remains available to
         recipients and network users under this License, and provided
         that such separate terms do not restrict the exercise of rights
         granted under this License for the Work or Derivative Work as a
@@ -313,27 +367,22 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 END OF TERMS AND CONDITIONS
 
-APPENDIX: How to apply the Me0wo Public License to your work.
+APPENDIX: Selection notice example.
 
-   To apply the Me0wo Public License to your work, attach the following
-   boilerplate notice, with the fields enclosed by brackets "[]"
-   replaced with your own identifying information. Do not include the
-   brackets. The text should be enclosed in the appropriate comment
-   syntax for the file format. We also recommend that a file or class
-   name and description of purpose be included on the same printed page
-   as the copyright notice for easier identification within third-party
-   archives.
+   Me0wo Public License 2.0 Selection
+   Work: Example 1.0
+   Copyright: (c) 2026 Example Author
+   Source: Required
+   Commercial: Allowed
+   AI: Named
+   Vendor: Anthropic, PBC
 
-Copyright [yyyy] [name of copyright owner]
+   The Work and Copyright lines are optional. The Source, Commercial
+   and AI lines are optional and take their defaults when omitted.
+   Vendor lines may appear only with AI: Named, and at least one is
+   required in that mode. Replace the example values. Do not add
+   other keys or values.
 
-Licensed under the Me0wo Public License, Version 1.3 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    https://github.com/Sn0wo2/Me0wo-LICENSE/blob/main/LICENSE
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+Me0wo grants permission to copy and distribute this License text
+unchanged for use with any work. This permission does not grant rights
+in any particular work.

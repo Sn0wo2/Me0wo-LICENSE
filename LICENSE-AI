@@ -1,0 +1,58 @@
+Me0wo AI Vendor Exclusion 2.0 (LICENSE-AI)
+
+This attachment applies only under Section 0 of the Me0wo Public
+License 2.0. Capitalized terms have the meanings given there.
+
+1. Excluded parties.
+
+   In Named mode, each entity identified by a Vendor entry is excluded
+   regardless of its business. In ALL mode, every individual or entity
+   that develops AI models for others or supplies AI models, AI
+   assistants, inference APIs, or AI training or evaluation services
+   to others as a product or service is excluded, whether paid or free,
+   public or private, for profit or otherwise. AI includes machine
+   learning and generative systems. Merely using AI internally or
+   supplying general-purpose infrastructure does not alone qualify.
+
+   Exclusion covers each such party under any name, its Legal Entity,
+   any successor to or entity formed to continue the relevant business
+   (whether by merger, acquisition, asset transfer, reorganization or
+   otherwise), and any person or intermediary to the extent acting on
+   its behalf or direction. Status is assessed at each exercise of
+   rights.
+
+2. No grant.
+
+   Excluded parties receive no rights of any kind under this License,
+   including copyright and patent rights, for any purpose, including
+   unrelated operations, internal research or non-commercial use.
+   This includes acts through crawlers, agents, services, models and
+   automated pipelines. Any purported sublicense to an excluded party
+   under this License is void.
+
+   All available text and data mining rights are expressly reserved
+   against excluded parties, including under Article 4(3) of Directive
+   (EU) 2019/790 where applicable. This includes scraping, indexing,
+   training, fine-tuning, evaluation, benchmarking, distillation,
+   retrieval, inference and synthetic data generation.
+
+3. Indirect supply.
+
+   You must not knowingly or with reason to know provide the Work,
+   any portion of it, or a Derivative Work to an excluded party,
+   directly or through others, including via prompts, uploads, APIs,
+   commissioned processing or dedicated feeds. You must not perform
+   those activities for an excluded party or use intermediaries,
+   datasets, embeddings, weights or other transformations to evade
+   these conditions. No retention or training by the recipient is
+   necessary for a transfer to count.
+
+   General public distribution in compliance with this License alone
+   requires no screening of visitors. Every recipient remains subject
+   to the exclusion. Public availability grants excluded parties no
+   rights and does not excuse targeted delivery through public links.
+   Independent local use of tools without providing the Work or a
+   Derivative Work to, or acting for, an excluded party remains
+   permitted subject to the other terms. Processing the Work through
+   a tool does not by itself make the output independent of the Work
+   for purposes of this attachment.
